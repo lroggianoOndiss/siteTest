@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://google.com",
+    "name": "Google Principal",
+    "contact": "no-usado-con-slack"
+  },
+  {
+    "url": "https://api.tuempresa.com/health",
+    "name": "API Producción"
+  },
+  {
+    "url": "https://admin.tuempresa.com"
+  }
+]
